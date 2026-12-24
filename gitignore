@@ -1,6 +1,0 @@
-.env
-*.xlsx
-*.csv
-*service-account*.json
-*credentials*.json
-*.original.json
